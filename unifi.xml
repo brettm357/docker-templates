@@ -13,7 +13,7 @@
   <Category>Network:Management Tools:</Category>
   <WebUI>https://[IP]:[PORT:8443]</WebUI>
   <TemplateURL>https://github.com/brettm357/docker-templates/blob/master/unifi.xml</TemplateURL>
-  <Icon>https://dl.ubnt.com/press/Company_Logos/U_Logo/WEB/U_Logo_RGB.png</Icon>
+  <Icon>https://raw.githubusercontent.com/brettm357/docker-templates/master/images/U_Logo_RGB.png</Icon>
   <ExtraParams/>
   <DonateText>Please Donate to the Project</DonateText>
   <DonateLink>https://paypal.me/brettm357?locale.x=en_AU</DonateLink>
